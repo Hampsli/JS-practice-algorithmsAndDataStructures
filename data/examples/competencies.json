@@ -1,0 +1,42 @@
+{
+  "example_set1": {
+    "competence": "leadership",
+    "abilities": [
+      {
+        "name": "clear instructions",
+        "level": "on progress",
+        "description": "Ability to give clear and concise instructions"
+      },
+      {
+        "name": "team motivation",
+        "level": "advanced",
+        "description": "Skill in motivating team members"
+      },
+      {
+        "name": "conflict resolution",
+        "level": "intermediate",
+        "description": "Managing and resolving team conflicts"
+      }
+    ]
+  },
+  "example_set2": {
+    "competence": "technical",
+    "abilities": [
+      {
+        "name": "code review",
+        "level": "intermediate",
+        "description": "Reviewing and improving code quality"
+      },
+      {
+        "name": "architecture design",
+        "level": "beginner",
+        "description": "Designing system architecture"
+      },
+      {
+        "name": "clear instructions",
+        "level": "advanced",
+        "description": "Technical documentation and instruction writing"
+      }
+    ]
+  }
+}
